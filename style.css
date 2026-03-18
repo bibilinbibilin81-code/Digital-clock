@@ -1,0 +1,36 @@
+ body {
+    background: #dfe6e9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card {
+    background: #fff;
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}  
+.time-box{
+    background: #f1f2f6;
+    padding: 20px;
+    border-radius: 10px;
+}      
+#clock {
+    font-size: 60px;
+    color: #333;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px rgb(170, 161, 161);
+}
+.days span {
+    margin: 5px;
+    color: #aaaaaab0;
+    letter-spacing: 6px;
+    font-size: 14px;
+}
+.days .active {
+    color: black;
+    font-weight: bold;
+}
